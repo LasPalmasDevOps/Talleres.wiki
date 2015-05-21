@@ -18,7 +18,7 @@ Un único fichero para dominarlos a todos, pero cada proyecto necesita el suyo p
 ***
 ## Caso real
 
- Eclipse, SVN repository, Sonatype Nexus Maven Repository Manager
+ Eclipse, SVN repository y Sonatype Nexus Maven Repository Manager.
 
  Tenemos que mantener compatibilidad de versiones (Eclipse, Maven etc) con otras empresas. Por lo que no podemos actualizar a las últimas versiones sin un consenso con el resto de las empresas.
 
