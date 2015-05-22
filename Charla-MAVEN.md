@@ -38,4 +38,5 @@ Dependencias entre proyectos:
 	Departamento-Listados usa Listados-Core.
 
 Solución al problema de dependencias de proyectos:
+
         Departamento-pom
