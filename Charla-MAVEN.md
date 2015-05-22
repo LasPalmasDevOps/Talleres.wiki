@@ -7,13 +7,12 @@
 ### Pom.xml
 Un único fichero para dominarlos a todos, pero cada proyecto necesita el suyo propio para ser dominado
 
-### Compilar con Maven
-	Project-->Clean…
-	Run As-->Maven Clean
+
 
 ### Deploy(Snapshots y release)
-	Run As-->Maven Clean
-	Run As-->Maven Build… (Especificando que quieres hacer deploy en el campo Goals)
+        Project-->Clean…
+        Run As-->Maven Clean
+        Run As-->Maven Build… (Especificando que quieres hacer deploy en el campo Goals)
 		Como en el POM se referencia a un Snapshot, se hará deploy sobre ese snapshot
 ***
 ## Caso real
