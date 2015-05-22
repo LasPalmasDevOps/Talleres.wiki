@@ -31,10 +31,11 @@ Un único fichero para dominarlos a todos, pero cada proyecto necesita el suyo p
 		Departamento-Listados -->Manager, interface e implementación
                                       -->Body(métodos de formateo de datos, fechas etc)
                 Departamento-core-->Tablas auxiliares
-		Departamento-pom
-
+		
 Dependencias entre proyectos:
 
 	Departamento-Web  usa Listados-Core, Departamento-Listados y Departamento-core.
 	Departamento-Listados usa Listados-Core.
 
+Solución al problema de dependencias de proyectos:
+        Departamento-pom
