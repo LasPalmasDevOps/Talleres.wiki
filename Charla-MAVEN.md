@@ -1,4 +1,4 @@
-## Lo principal de MAVEN
+## MAVEN desde el punto de vista del programador
 ### Infierno de los JAR
 	Antes de MAVEN se incluían los Jar en cada proyecto en el build  path
 	C:\Users\Usuario\.m2\repository\com\compañia\departamento
