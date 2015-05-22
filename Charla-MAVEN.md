@@ -1,7 +1,7 @@
 ## MAVEN desde el punto de vista del programador
 ### Infierno de los JAR
 	Antes de MAVEN se incluían los Jar en cada proyecto en el build  path
-        Maven-->Update Project (con Force Update of Snapshots/Releases marcado)
+    Maven-->Update Project (con Force Update of Snapshots/Releases marcado)
 	C:\Users\Usuario\.m2\repository\com\compañia\departamento
 		\listados-core\0.0.7-SNAPSHOT
 
