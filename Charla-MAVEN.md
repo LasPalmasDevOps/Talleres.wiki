@@ -37,7 +37,8 @@ Un único fichero para dominarlos a todos, pero cada proyecto necesita el suyo p
 Dependencias entre proyectos:
 
 	Departamento-Web  usa Listados-Core, Departamento-Listados y Departamento-core.
-	Departamento-Listados usa Listados-Core.
+	Departamento-Listados usa Listados-Core y Departamento-core.
+        Listados-Core usa Departamento-Core.
 
 Solución al problema de dependencias de proyectos:
 
