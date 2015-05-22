@@ -1,6 +1,7 @@
 ## MAVEN desde el punto de vista del programador
 ### Infierno de los JAR
 	Antes de MAVEN se incluían los Jar en cada proyecto en el build  path
+    Con Maven no hay que controlar las relaciones o necesidades de un Jar con otros. Maven se encarga de hacerlo por nosotros.
     Maven-->Update Project (con "Force Update of Snapshots/Releases" marcado)
 	C:\Users\Usuario\.m2\repository\com\compañia\departamento
 		\listados-core\0.0.7-SNAPSHOT
